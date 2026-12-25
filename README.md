@@ -43,11 +43,9 @@
 **AI Engineer Intern / Full Stack Intern — Forsys Inc.**  
 Approximately five months of internship experience. My interests include applied AI, backend/API development, and building complete web applications.
 
-## GitHub
+## GitHub activity
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=akshithshalva&show_icons=true&hide_title=true&include_all_commits=true)](https://github.com/akshithshalva)
-
-See my [GitHub profile and contribution activity](https://github.com/akshithshalva).
+See my [GitHub profile](https://github.com/akshithshalva) for current repository statistics and contribution activity.
 
 ## Get in touch
 
